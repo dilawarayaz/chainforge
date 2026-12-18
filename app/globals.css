@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@keyframes fadeup { from { opacity:0; transform: translateY(8px);} to { opacity:1; transform:none;} }
+.fadeup { animation: fadeup .35s ease both; }
